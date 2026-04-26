@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  padding: 40px 0;
+  background-color: #d9d9d9;
+  font-family: "Times New Roman", serif;
+}
+
+.my-list {
+  background-color: #f7f381;
+  border: 1px solid #f7f381;
+  box-shadow: 0 0 10px 2px #333333;
+  width: 500px;
+  padding: 8px 24px;
+  margin: 0 auto;
+  font-size: 30px;
+}
+
+h1 {
+  text-align: center;
+  margin: 28px 0 16px;
+}
+
+p {
+  text-align: center;
+  margin: 0 0 20px;
+}
+
+ol {
+  margin: 12px;
+}
